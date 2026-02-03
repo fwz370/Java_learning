@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/day01-collection/day01-collection.iml" filepath="$PROJECT_DIR$/day01-collection/day01-collection.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day02-map-stream/day02-map-stream.iml" filepath="$PROJECT_DIR$/day02-map-stream/day02-map-stream.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day03-file-io/day03-file-io.iml" filepath="$PROJECT_DIR$/day03-file-io/day03-file-io.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day04-thread/day04-thread.iml" filepath="$PROJECT_DIR$/day04-thread/day04-thread.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day05-net/day05-net.iml" filepath="$PROJECT_DIR$/day05-net/day05-net.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day06-junit-reflect-annotation-proxy/day06-junit-reflect-annotation-proxy.iml" filepath="$PROJECT_DIR$/day06-junit-reflect-annotation-proxy/day06-junit-reflect-annotation-proxy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/itheima-chat-server/itheima-chat-server.iml" filepath="$PROJECT_DIR$/itheima-chat-server/itheima-chat-server.iml" />
+      <module fileurl="file://$PROJECT_DIR$/itheima-chat-system/itheima-chat-system.iml" filepath="$PROJECT_DIR$/itheima-chat-system/itheima-chat-system.iml" />
+      <module fileurl="file://$PROJECT_DIR$/javaseaipro.iml" filepath="$PROJECT_DIR$/javaseaipro.iml" />
+    </modules>
+  </component>
+</project>
